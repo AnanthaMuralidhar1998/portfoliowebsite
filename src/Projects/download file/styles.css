@@ -1,0 +1,13 @@
+.download{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.download button{
+    padding: 25px 50px;
+    background-color: brown;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

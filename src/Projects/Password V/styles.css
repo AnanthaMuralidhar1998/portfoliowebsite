@@ -1,0 +1,43 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.password{
+    width: 500px;
+    height: 150px;
+    background-color: brown;
+    padding: 20px;
+    box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+}
+.password h1{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+}
+.password h1:hover{
+    text-decoration: 2px underline white;
+}
+.password input{
+    width: 30%;
+    height: 40px;
+    position: absolute;
+    margin-top: 35px;
+    outline-style: double;
+    outline-color: darkred;
+    font-size: 25px;
+}
+.password i{
+    color: black;
+    position: relative;
+    font-size: 25px;
+    top: 40px;
+    left: 420px;
+}

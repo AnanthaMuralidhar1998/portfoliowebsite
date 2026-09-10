@@ -1,0 +1,52 @@
+.qrcode {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0,0.2);
+}
+
+.data input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.data img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+    display: none;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.data button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: capitalize;
+}
+
+.data button:hover {
+    background-color: #0056b3;
+}

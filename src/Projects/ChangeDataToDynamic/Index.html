@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Change Data to Dynamic </title>
+</head>
+<body>
+    <!-- level 1 -->
+     <h1 id="a"> hello world </h1>
+     <button onclick="changeContent()"> change content </button>
+
+     <script>
+        function changeContent(){
+            document.getElementById("a").innerHTML = "change content";
+        }
+     </script>
+
+     <!-- level 2 -->
+
+     <h1 id="b"> hello world </h1>
+     <button id="change"> change content </button>
+
+     <script>
+        change.addEventListener('click',()=>{
+            b.innerHTML = "change content";
+        })
+     </script>
+
+     <!-- level 3  -->
+
+     <h1 id="c"> hello world </h1>
+
+     <script>
+        c.addEventListener("click",()=>{
+            c.innerHTML = "change content";
+        })
+     </script>
+</body>
+</html>
